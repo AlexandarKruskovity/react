@@ -1,39 +1,11 @@
+import {Header} from './components/Header'
+import {StudentList} from './components/StudentList'
+import {Footer} from './components/Footer'
 
 
 
-/* function StudentCard()
-{
-return(
-<>
-<h1>Jon Doe</h1>
-<h2>Szakma: Villanyszerelő</h2>
-<h2>Kedvenc nyelv: Angol</h2>
-<h2>Github: JD123</h2>
-</>
-);
-}
-function Header()
-{
-  return(
-  <>
-  <h1>Tanulói kurzuskatalógus</h1>
-  <hr></hr>
-  </>)
-}
-function Footer()
-{
-  return(<h1>@ Frontend 2026</h1>)
-}
-function StudentList()
-{
-return(
-<>
-<StudentCard/>
-<StudentCard/>
-<StudentCard/>
-</>
-)
-}
+
+
 function App()
 {
   return(<>
@@ -46,7 +18,8 @@ function App()
 }
 
 export default App
- */
+ 
+
 
 /* export default function Udvozlet()
 {
