@@ -1,11 +1,7 @@
- export function StudentCard()
-{
-return(
-<>
-<h1>Jon Doe</h1>
-<h2>Szakma: Villanyszerelő</h2>
-<h2>Kedvenc nyelv: Angol</h2>
-<h2>Github: JD123</h2>
-</>
-);
+export function StudentCard({ name, gitHub }) {
+    if (gitHub) {
+        return <p>{name} - GitHub: Kissp</p>;
+    } else {
+        return <p>{name} - Nincs GitHub fiókja</p>;
+    }
 }
